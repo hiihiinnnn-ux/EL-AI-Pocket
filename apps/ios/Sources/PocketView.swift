@@ -1,7 +1,7 @@
 import SwiftUI
 import Foundation
 
-private let background = Color(red: 13/255, green: 15/255, blue: 18/255)
+private let pocketBackground = Color(red: 13/255, green: 15/255, blue: 18/255)
 private let surface = Color(red: 27/255, green: 30/255, blue: 35/255)
 
 struct PocketView: View {
@@ -71,7 +71,7 @@ struct PocketView: View {
                 .frame(maxWidth: .infinity, minHeight: geometry.size.height)
             }.defaultScrollAnchor(.center)
         }
-        .background(background.ignoresSafeArea())
+        .background(pocketBackground.ignoresSafeArea())
         .environment(\.layoutDirection, arabic ? .rightToLeft : .leftToRight)
         .tint(.white)
     }
