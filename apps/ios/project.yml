@@ -1,0 +1,22 @@
+name: ELPocket
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  ELPocket:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: space.elsai.pocket
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: EL AI Pocket
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        TARGETED_DEVICE_FAMILY: "1,2"
+schemes:
+  ELPocket:
+    build:
+      targets:
+        ELPocket: all
