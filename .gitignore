@@ -1,0 +1,15 @@
+**/.DS_Store
+**/.gradle/
+**/build/
+**/local.properties
+**/DerivedData/
+**/*.xcodeproj/
+**/.idea/
+**/xcuserdata/
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+.env
+.env.*
+!.env.example
